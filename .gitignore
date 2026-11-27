@@ -1,0 +1,16 @@
+# Dossiers à ignorer
+frontend/node_modules/
+frontend/.next/
+backend/venv/
+backend/__pycache__/
+
+# Fichiers de base de données
+backend/*.db
+*.sqlite
+
+# Fichiers d'environnement
+.env
+.env.local
+
+# Fichiers système Mac
+.DS_Store
